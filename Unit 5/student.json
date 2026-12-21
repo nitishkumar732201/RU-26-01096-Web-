@@ -1,0 +1,41 @@
+{
+    "about": "I am Nitish Kumar, a B.Tech Computer Science and Engineering student with an interest in artificial intelligence, programming and modern web technologies.",
+    "focus": "I am focused on developing strong programming fundamentals, creating clean user interfaces and building useful projects through continuous learning.",
+    "education": [
+        {
+            "year": "2023",
+            "title": "10th - Cambridge Public School",
+            "institution": "Secondary education"
+        },
+        {
+            "year": "2025",
+            "title": "12th - Amarpura High School",
+            "institution": "Senior secondary education"
+        },
+        {
+            "year": "2026",
+            "title": "B.Tech CSE (AI & ML)",
+            "institution": "Rungta International Skills University"
+        }
+    ],
+    "skills": [
+        {
+            "name": "HTML"
+        },
+        {
+            "name": "CSS"
+        },
+        {
+            "name": "JavaScript"
+        },
+        {
+            "name": "Python"
+        },
+        {
+            "name": "MS Office"
+        },
+        {
+            "name": "Artificial Intelligence"
+        }
+    ]
+}

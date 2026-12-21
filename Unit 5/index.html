@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nitish Kumar - Computer Science student portfolio.">
+    <title>Nitish Kumar | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+    <header class="topbar">
+        <a class="brand" href="#home" aria-label="Go to home">
+            <span class="brand-mark">NK</span>
+            <span>NITISH<span class="brand-dot">.</span>DEV</span>
+        </a>
+
+        <nav class="nav-links" aria-label="Main navigation">
+            <a class="active" href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <a class="nav-cta" href="#contact">Let's Talk</a>
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy reveal">
+                <div class="availability"><span></span> Available for opportunities</div>
+                <p class="hero-kicker">Hello, I am</p>
+                <h1>Nitish <span>Kumar</span></h1>
+                <p class="role">Computer Science <span>&amp; AI/ML Student</span></p>
+                <p class="hero-description">
+                    I build practical web experiences, explore artificial intelligence,
+                    and turn ideas into clean, reliable digital solutions.
+                </p>
+                <div class="hero-actions">
+                    <a class="primary-button" href="#education">Explore Portfolio <b>↗</b></a>
+                    <a class="secondary-button" href="mailto:nitishkumar732201@gmail.com">Email Me</a>
+                </div>
+                <div class="hero-stats">
+                    <div><strong id="skillCount">06</strong><span>Technical Skills</span></div>
+                    <div><strong>1st</strong><span>Semester</span></div>
+                    <div><strong>100%</strong><span>Learning Mindset</span></div>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="code-window">
+                    <div class="window-bar">
+                        <div class="window-dots"><span></span><span></span><span></span></div>
+                        <span>portfolio.js</span>
+                        <span class="window-status">●</span>
+                    </div>
+                    <pre><code><span class="code-purple">const</span> <span class="code-blue">developer</span> = {
+  name: <span class="code-green">"Nitish Kumar"</span>,
+  field: <span class="code-green">"CSE & AI/ML"</span>,
+  mindset: <span class="code-green">"Always learning"</span>,
+  status: <span class="code-green">"Building"</span>
+};</code></pre>
+                </div>
+                <div class="tech-badge badge-html">HTML</div>
+                <div class="tech-badge badge-python">PYTHON</div>
+                <div class="tech-badge badge-ai">AI / ML</div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading reveal">
+                <span>01 / About</span>
+                <h2>Building with curiosity.<br><em>Growing through code.</em></h2>
+            </div>
+            <div class="about-grid">
+                <article class="about-card reveal">
+                    <span class="card-number">01</span>
+                    <h3>About Me</h3>
+                    <p id="aboutText">Loading profile...</p>
+                </article>
+                <article class="about-card highlight-card reveal">
+                    <span class="card-number">02</span>
+                    <h3>My Focus</h3>
+                    <p id="focusText">Loading focus...</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="section-heading reveal">
+                <span>02 / Education</span>
+                <h2>Academic <em>Journey</em></h2>
+            </div>
+            <div class="timeline" id="educationList"></div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading reveal">
+                <span>03 / Expertise</span>
+                <h2>Skills <em>&amp; Tools</em></h2>
+            </div>
+            <div class="skills-grid" id="skillsList"></div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="contact-copy reveal">
+                <span>04 / Contact</span>
+                <h2>Let's build something <em>great.</em></h2>
+                <p>Have a project, opportunity or just want to connect? Feel free to reach out.</p>
+            </div>
+            <div class="contact-links reveal">
+                <a href="mailto:nitishkumar732201@gmail.com">
+                    <span>Email</span>
+                    <strong>nitishkumar732201@gmail.com</strong>
+                    <b>↗</b>
+                </a>
+                <a href="https://www.linkedin.com/in/nitish-kumar-3b3353429/" target="_blank" rel="noopener noreferrer">
+                    <span>LinkedIn</span>
+                    <strong>View Profile</strong>
+                    <b>↗</b>
+                </a>
+                <a href="https://github.com/nitishkumar732201" target="_blank" rel="noopener noreferrer">
+                    <span>GitHub</span>
+                    <strong>View Repositories</strong>
+                    <b>↗</b>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="brand footer-brand" href="#home"><span class="brand-mark">NK</span><span>NITISH<span class="brand-dot">.</span>DEV</span></a>
+        <p>&copy; 2026 Nitish Kumar. Built with HTML, CSS &amp; JavaScript.</p>
+        <a class="back-top" href="#home">Back to top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

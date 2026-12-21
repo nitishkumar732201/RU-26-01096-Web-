@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple interactive calculator for two numbers.">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="calculator-page">
+        <section class="calculator-card" aria-labelledby="calculatorTitle">
+            <header class="calculator-header">
+                <span class="eyebrow">Practical 4</span>
+                <h1 id="calculatorTitle">Simple Calculator</h1>
+                <p>Enter two numbers and choose an operation.</p>
+            </header>
+
+            <div class="input-grid">
+                <div class="field">
+                    <label for="firstNumber">First Number</label>
+                    <input type="number" id="firstNumber" placeholder="0" step="any">
+                </div>
+
+                <div class="field">
+                    <label for="secondNumber">Second Number</label>
+                    <input type="number" id="secondNumber" placeholder="0" step="any">
+                </div>
+            </div>
+
+            <div class="operation-grid" aria-label="Calculator operations">
+                <button type="button" class="operation" data-operation="add" aria-label="Addition">
+                    <span class="symbol">+</span>
+                    <span>Add</span>
+                </button>
+                <button type="button" class="operation" data-operation="subtract" aria-label="Subtraction">
+                    <span class="symbol">-</span>
+                    <span>Subtract</span>
+                </button>
+                <button type="button" class="operation" data-operation="multiply" aria-label="Multiplication">
+                    <span class="symbol">x</span>
+                    <span>Multiply</span>
+                </button>
+                <button type="button" class="operation" data-operation="divide" aria-label="Division">
+                    <span class="symbol">/</span>
+                    <span>Divide</span>
+                </button>
+            </div>
+
+            <div class="result-box" id="resultBox" role="status" aria-live="polite">
+                <span>Result</span>
+                <strong id="result">--</strong>
+            </div>
+
+            <button type="button" class="clear-button" id="clearButton">Clear</button>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

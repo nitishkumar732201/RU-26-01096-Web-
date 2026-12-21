@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal profile of Nitish Kumar, Computer Science Engineering student.">
+    <title>Nitish Kumar | Personal Profile</title>
+    <style>
+        :root {
+            --navy: #0f172a;
+            --navy-light: #1e293b;
+            --blue: #2563eb;
+            --blue-light: #dbeafe;
+            --text: #1e293b;
+            --muted: #64748b;
+            --surface: #ffffff;
+            --background: #f1f5f9;
+            --border: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            color: var(--blue);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        header {
+            background: var(--navy);
+            color: #ffffff;
+            border-bottom: 4px solid var(--blue);
+        }
+
+        .header-inner {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 28px 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+        }
+
+        .header-title h1 {
+            font-size: 34px;
+            line-height: 1.2;
+            letter-spacing: -0.5px;
+        }
+
+        .header-title p {
+            margin-top: 6px;
+            color: #cbd5e1;
+            font-size: 16px;
+        }
+
+        .header-badge {
+            flex-shrink: 0;
+            padding: 8px 14px;
+            border: 1px solid #334155;
+            border-radius: 999px;
+            color: #bfdbfe;
+            font-size: 13px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+        }
+
+        main {
+            max-width: 1120px;
+            margin: 0 auto;
+            padding: 36px 24px 48px;
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 24px;
+            align-items: start;
+        }
+
+        .sidebar,
+        .content {
+            display: grid;
+            gap: 24px;
+        }
+
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+            padding: 26px;
+        }
+
+        .card h2 {
+            margin-bottom: 16px;
+            color: var(--navy);
+            font-size: 20px;
+            letter-spacing: -0.2px;
+        }
+
+        .profile-card {
+            text-align: left;
+        }
+
+        .initials {
+            width: 76px;
+            height: 76px;
+            margin-bottom: 18px;
+            display: grid;
+            place-items: center;
+            border-radius: 50%;
+            background: var(--navy);
+            color: #ffffff;
+            font-size: 26px;
+            font-weight: 800;
+        }
+
+        .profile-card p {
+            color: #475569;
+        }
+
+        .profile-card p + p {
+            margin-top: 12px;
+        }
+
+        ol,
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #475569;
+        }
+
+        li:last-child {
+            margin-bottom: 0;
+        }
+
+        li b {
+            color: var(--navy);
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skills span {
+            padding: 8px 14px;
+            border: 1px solid #bfdbfe;
+            border-radius: 999px;
+            background: var(--blue-light);
+            color: #1e40af;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        .contact-list {
+            display: grid;
+            gap: 12px;
+        }
+
+        .contact-row {
+            display: grid;
+            grid-template-columns: 72px 1fr;
+            gap: 10px;
+        }
+
+        .contact-row strong {
+            color: var(--navy);
+        }
+
+        footer {
+            padding: 20px 24px;
+            background: var(--navy);
+            color: #94a3b8;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media (max-width: 760px) {
+            .header-inner {
+                align-items: flex-start;
+            }
+
+            .header-badge {
+                display: none;
+            }
+
+            main {
+                grid-template-columns: 1fr;
+                padding-top: 24px;
+            }
+
+            .header-title h1 {
+                font-size: 28px;
+            }
+        }
+
+        @media (max-width: 460px) {
+            .header-inner,
+            main,
+            footer {
+                padding-left: 16px;
+                padding-right: 16px;
+            }
+
+            .card {
+                padding: 20px;
+            }
+
+            .contact-row {
+                grid-template-columns: 1fr;
+                gap: 2px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="header-inner">
+            <div class="header-title">
+                <h1>Nitish Kumar</h1>
+                <p>Computer Science Engineering Student</p>
+            </div>
+            <div class="header-badge">Profile</div>
+        </div>
+    </header>
+
+    <main>
+        <aside class="sidebar">
+            <section class="card profile-card">
+                <div class="initials" aria-hidden="true">NK</div>
+                <h2>About Me</h2>
+                <p>
+                    Hello! I am <strong>Nitish Kumar</strong>, from Bihar.
+                    I am currently pursuing <strong>B.Tech in Computer Science and Engineering</strong>
+                    at Rungta International Skills University.
+                </p>
+                <p>
+                    I am passionate about technology, programming and learning new skills.
+                    I enjoy coding, playing cricket and esports games.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>My Skills</h2>
+                <div class="skills">
+                    <span>HTML</span>
+                    <span>Python</span>
+                    <span>MS Office</span>
+                </div>
+            </section>
+        </aside>
+
+        <div class="content">
+            <section class="card">
+                <h2>Educational Qualifications</h2>
+                <ol>
+                    <li><b>10th:</b> Cambridge Public School - 2023</li>
+                    <li><b>12th:</b> Amarpura High School - 2025</li>
+                    <li><b>B.Tech CSE:</b> Rungta International Skills University - 1st Semester</li>
+                </ol>
+            </section>
+
+            <section class="card">
+                <h2>My Hobbies</h2>
+                <ul>
+                    <li>Coding and Programming</li>
+                    <li>Playing Cricket</li>
+                    <li>Esports and Online Gaming</li>
+                </ul>
+            </section>
+
+            <section class="card">
+                <h2>Career Goal</h2>
+                <p>
+                    My career goal is to become a skilled engineer in my field,
+                    improve my technical knowledge and use my skills to create innovative solutions.
+                </p>
+            </section>
+
+            <section class="card">
+                <h2>Contact &amp; Social Profiles</h2>
+                <div class="contact-list">
+                    <div class="contact-row">
+                        <strong>Email</strong>
+                        <a href="mailto:nitishkumar732201@gmail.com">nitishkumar732201@gmail.com</a>
+                    </div>
+                    <div class="contact-row">
+                        <strong>LinkedIn</strong>
+                        <a href="https://www.linkedin.com/in/nitish-kumar-3b3353429/" target="_blank" rel="noopener noreferrer">Visit My LinkedIn</a>
+                    </div>
+                    <div class="contact-row">
+                        <strong>GitHub</strong>
+                        <a href="https://github.com/nitishkumar732201" target="_blank" rel="noopener noreferrer">Visit My GitHub</a>
+                    </div>
+                    <div class="contact-row">
+                        <strong>Phone</strong>
+                        <a href="tel:+917322010643">+91 7322010643</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nitish Kumar | Personal Profile</p>
+    </footer>
+</body>
+</html>

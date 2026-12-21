@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Registration page for Rungta International Skills University Annual Tech Fest 2026.">
+    <title>Tech Fest 2026 | Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="page-shell">
+        <aside class="event-panel">
+            <div class="brand">
+                <div class="brand-mark" aria-hidden="true">RISU</div>
+                <div>
+                    <strong>Rungta International</strong>
+                    <span>Skills University</span>
+                </div>
+            </div>
+
+            <div class="event-copy">
+                <span class="eyebrow">Annual Event 2026</span>
+                <h1>Tech Fest <span>2026</span></h1>
+                <p>
+                    Showcase your talent in technical, cultural and sports
+                    activities at one of the university's biggest annual events.
+                </p>
+            </div>
+
+            <div class="event-meta">
+                <div>
+                    <span class="meta-label">Categories</span>
+                    <strong>Technical &amp; Cultural</strong>
+                </div>
+                <div>
+                    <span class="meta-label">Registration</span>
+                    <strong>Open for students</strong>
+                </div>
+            </div>
+        </aside>
+
+        <section class="form-panel">
+            <div class="form-wrap">
+                <div class="form-heading">
+                    <span class="step">Participant Registration</span>
+                    <h2>Register for the event</h2>
+                    <p>Complete the form below to reserve your place.</p>
+                </div>
+
+                <form id="registrationForm">
+                    <div class="field">
+                        <label for="name">Participant Name</label>
+                        <input type="text" id="name" name="name"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                               placeholder="you@example.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="field">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone"
+                                   placeholder="10 digit mobile number"
+                                   pattern="[0-9]{10}" required>
+                        </div>
+
+                        <div class="field">
+                            <label for="dob">Date of Birth</label>
+                            <input type="date" id="dob" name="dob" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="category">Event Category</label>
+                        <select id="category" name="category" required>
+                            <option value="">Select a category</option>
+                            <option value="Technical">Technical</option>
+                            <option value="Cultural">Cultural</option>
+                            <option value="Sports">Sports</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <label class="terms" for="terms">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <span>I accept the Terms and Conditions.</span>
+                    </label>
+
+                    <div class="form-actions">
+                        <button type="submit" class="submit">Submit Registration</button>
+                        <button type="reset" class="reset">Reset</button>
+                    </div>
+
+                    <p class="success-message" id="successMessage" role="status" aria-live="polite">
+                        Registration successful!
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const form = document.getElementById("registrationForm");
+        const successMessage = document.getElementById("successMessage");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            successMessage.classList.add("visible");
+            form.reset();
+        });
+
+        form.addEventListener("reset", function () {
+            successMessage.classList.remove("visible");
+        });
+    </script>
+</body>
+</html>
